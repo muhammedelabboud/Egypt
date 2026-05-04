@@ -1,0 +1,25 @@
+body{
+    background-color: peachpuff;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+h1,h2{
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+a{
+    color: slateblue;
+}
+nav ul{
+    background-color: sandybrown;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: ridge;
+    border-color: seashell;
+    padding: 10px;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline;
+    margin-left: 10px;
+    margin-right: 10px;
+}
